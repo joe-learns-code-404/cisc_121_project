@@ -76,10 +76,9 @@ During testing, I discovered that clicking the brightness adjustment button with
 
 | Test Case | Expected Result | Initial Result | Final Status |
 |---|---|---|---|
-| Upload a valid image | Image appears | Successful | Pass |
-| Adjust maximum brightness | Valid edited image | Successful | Pass |
-| Edit without uploading an image | Warning message | Application crashed | Fixed |
-| Reset after editing | Original image restored | Successful | Pass |
+| Select an inventory item to be used | Code informs if you are able to use item | Failed | Fixed |
+| Going back and forth between two rooms | Descriptions display each time, and items are recorded if you take them or not | Successful | Pass |
+| Use item or allowed rooms | Item needs to be used each time, user can pass as long as item is in invetory | Application crashed | Fixed |
 
 *Instructions: Reflect on your development and testing experience. Consider the following questions:*
 
