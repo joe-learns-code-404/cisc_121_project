@@ -18,17 +18,15 @@ There are different tasks, items and cool features that a player needs to use in
 *Figure 1: The starting page.*
 <img width="1336" height="324" alt="start-up" src="https://github.com/user-attachments/assets/63f6f6ec-16d5-4f4b-8565-904988f6448a" />
 
-
 *Figure 3: Description*
 <img width="1000" height="600" alt="start-up" src="https://github.com/user-attachments/assets/a2c7004f-d097-4564-9278-00641b456c46" />
 
 *Figure 2: Inventory*
 <img width="2860" height="398" alt="inventory" src="https://github.com/user-attachments/assets/a00aec45-8442-456b-bd2c-b4e3fa8e1088" />
-
+<img width="2850" height="514" alt="Screenshot 2026-12-11 224240" src="https://github.com/user-attachments/assets/91390a05-bb17-4517-a182-101a7b6ed7d3" />
 
 *Figure 3: Choices*
 <img width="2844" height="370" alt="options" src="https://github.com/user-attachments/assets/0623f4cc-b053-4e8c-8768-f36ca88d1bc6" />
-
 
 ## Features
 
