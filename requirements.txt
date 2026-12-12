@@ -1,1 +1,2 @@
 * Tkinter is alreayd in python library :)
+* could add PIL if you want to add your own stylizations that aren't available in only Python3
