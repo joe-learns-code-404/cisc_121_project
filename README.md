@@ -4,11 +4,7 @@
 
 ## 🎬 Demo Video
 
-
-
 https://github.com/user-attachments/assets/a01d0a69-f977-48ca-b723-f7415ed091f5
-
-
 
 [Watch the Project Demonstration](YOUR_VIDEO_LINK)
 
@@ -68,51 +64,60 @@ There are different tasks, items and cool features that a player needs to use in
 
 ## Lessons Learned
 
-While developing this application, I learned how to connect Python functions to a graphical interface. I also learned that an application working under normal conditions does not necessarily mean it works in every situation.
-
-During testing, I discovered that clicking the brightness adjustment button without uploading an image caused the application to crash. I resolved this issue by adding input validation.
+Maze. That kicked my booty.
+I want to find an easier way to implement that.
 
 ### Example Test Cases
 
 | Test Case | Expected Result | Initial Result | Final Status |
 |---|---|---|---|
-| Select an inventory item to be used | Code informs if you are able to use item | Failed | Fixed |
+| Select an inventory item to be used | Code informs if you are able to use item | Code Error | Fixed |
 | Going back and forth between two rooms | Descriptions display each time, and items are recorded if you take them or not | Successful | Pass |
-| Use item or allowed rooms | Item needs to be used each time, user can pass as long as item is in invetory | Application crashed | Fixed |
-
-*Instructions: Reflect on your development and testing experience. Consider the following questions:*
+| Use item or allowed rooms | Item needs to be used each time, user can pass as long as item is in inventory | Rooms remained unlocked after key dropped | Fixed |
 
 - What new programming concepts or skills did you learn?
+    - How to use Tkinter and create a game-like GUI
+    - implementing buttons and different cases that need to be put in place for different actions
 - What challenges did you encounter?
+    - Figuring out which code spaces would allow Tkinter to run :(
+    - getting the interface to look appealing and fit the style of the story
 - What testing approaches did you apply?
+    - trial and error :P
+    - playing through the game myself
+    - got a friend to run through to see if they noticed something I didn't
 - Which test cases failed, and why?
+    - some test cases involving displayed text
+    - the entire maze was a bunch of trial and error with mostly errors
 - How did you identify and resolve bugs?
+    - I had to play through it myself
+    - or just run the code and see which line they identified an error in
 - What would you do differently if you started the project again?
+    - I would likely want to have more of an understanding of which GUI are best for game creation
+    - I tried to use Gradio for a while and was having many difficulties
 
 ## Opportunities
 
 In the future, I would like to extend this application by:
 
-- Adding contrast and saturation adjustments.
-- Supporting additional image formats.
-- Improving the user interface.
-- Adding an undo and redo feature.
-
-*Instructions: Discuss possible future improvements, additional features, and opportunities to extend your application. These do not need to be implemented for your current submission.*
+- Having different backgrounds and colours for each room to customize the experience more
+- Sound effects??? perchance >:)
+- Have the buttons work more smoothy and have the goal a bit more apparent
+- More wrong options for the maze and an easier way to check the note
+- A deeper story and exploration for the player
 
 ## Wins
 
-I am particularly proud of successfully connecting the brightness slider to the image preview. I enjoyed experimenting with image processing and was surprised by how a few Python functions could create an interactive application.
-
-Finding and fixing unexpected bugs also helped me become more confident in my programming and problem-solving abilities.
-
-*Instructions: Celebrate your achievements and reflect on your personal experience.*
-
 - What are you most proud of achieving?
+    - I am most proud of my ability to get a working maze in the game!!
 - What did you particularly enjoy?
+    - I really enjoyed creating a story that the game was supposed to go through for the players to experience
 - What surprised you during development?
+    - How annoying implementing GUI is
+    - if/else statements are still very useful and great and beautiful
 - Did you accomplish something you initially thought would be difficult?
+    - I thought it would be more difficult to create multiple options for a player to go
 - How has this project helped you grow as a programmer?
+    - I KNOW HOW TO USE TKINTER NOW YEAAAAAAHHHHH
 
 ## About the Developer
 
