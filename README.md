@@ -8,8 +8,6 @@
 
 [Watch the Project Demonstration](https://github.com/user-attachments/assets/127582da-2a09-49d7-8442-7e70f9c49033)
 
-*Instructions: Replace the link above with your own 30–120 second demonstration video. Show your application in action and explain its main features. You can also upload your video directly by dragging and dropping it into the GitHub README editor.*
-
 ## Project Description
 
 This is an interactive story that allows the user to explore and figure out how to escape.
