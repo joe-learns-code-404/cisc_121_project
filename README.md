@@ -16,18 +16,19 @@ There are different tasks, items and cool features that a player needs to use in
 ## Screenshots (Recommended)
 
 *Figure 1: The starting page.*
-<img width="1000" height="600" alt="start-up" src="https://github.com/user-attachments/assets/a1dd0aa8-67dc-4fde-b674-d4d7362478f2" />
+<img width="1336" height="324" alt="start-up" src="https://github.com/user-attachments/assets/63f6f6ec-16d5-4f4b-8565-904988f6448a" />
+
 
 *Figure 3: Description*
-<img width="1000" height="600" alt="text" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+<img width="1000" height="600" alt="start-up" src="https://github.com/user-attachments/assets/a2c7004f-d097-4564-9278-00641b456c46" />
 
 *Figure 2: Inventory*
-<img width="1000" height="600" alt="inventory" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+<img width="2860" height="398" alt="inventory" src="https://github.com/user-attachments/assets/a00aec45-8442-456b-bd2c-b4e3fa8e1088" />
 
-*Figure 3: Directions*
-<img width="1000" height="600" alt="direction" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
-*Instructions: Capture screenshots of your working application, drag and drop the images and the link will be generated automatically.*
+*Figure 3: Choices*
+<img width="2844" height="370" alt="options" src="https://github.com/user-attachments/assets/0623f4cc-b053-4e8c-8768-f36ca88d1bc6" />
+
 
 ## Features
 
