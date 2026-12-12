@@ -22,16 +22,16 @@ There are different tasks, items and cool features that a player needs to use in
 ## Screenshots (Recommended)
 
 *Figure 1: The starting page.*
-<img width="1000" height="600" alt="interface" src="https://github.com/user-attachments/assets/a1dd0aa8-67dc-4fde-b674-d4d7362478f2" />
+<img width="1000" height="600" alt="start-up" src="https://github.com/user-attachments/assets/a1dd0aa8-67dc-4fde-b674-d4d7362478f2" />
 
 *Figure 3: Description*
-<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+<img width="1000" height="600" alt="text" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
 *Figure 2: Inventory*
-<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+<img width="1000" height="600" alt="inventory" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
 *Figure 3: Directions*
-<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+<img width="1000" height="600" alt="direction" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
 *Instructions: Capture screenshots of your working application, drag and drop the images and the link will be generated automatically.*
 
