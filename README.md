@@ -56,7 +56,7 @@ There are different tasks, items and cool features that a player needs to use in
 
 ### Step 1: Clone the repository
 
-`git clone YOUR_GITHUB_REPOSITORY_LINK`
+`git clone https://github.com/joe-learns-code-404/cisc_121_project/tree/main`
 
 ### Step 2: Install dependencies
 
