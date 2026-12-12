@@ -14,56 +14,45 @@ https://github.com/user-attachments/assets/a01d0a69-f977-48ca-b723-f7415ed091f5
 
 *Instructions: Replace the link above with your own 30–120 second demonstration video. Show your application in action and explain its main features. You can also upload your video directly by dragging and dropping it into the GitHub README editor.*
 
-## 🌐 Live Application (Optional)
-
-[Launch the Application](YOUR_APPLICATION_LINK)
-
-*Instructions: If you have deployed your application on Hugging Face Spaces or another hosting platform, provide the link here. Otherwise, remove this section. Deployment is not required.*
-
 ## Project Description
 
-My Photo Studio is a Python application that allows users to edit images, adjust brightness, and preview their changes through an interactive graphical interface.
-
-*Instructions: Briefly describe your application, the problem it addresses, its purpose, and its intended users.*
+This is an interactive story that allows the user to explore and figure out how to escape.
+There are different tasks, items and cool features that a player needs to use in order to complete the game.
 
 ## Screenshots (Recommended)
 
-
-
-*Figure 1: Main application interface.*
-
+*Figure 1: The starting page.*
 <img width="1000" height="600" alt="interface" src="https://github.com/user-attachments/assets/a1dd0aa8-67dc-4fde-b674-d4d7362478f2" />
 
-
-*Figure 2: Example of an edited image.*
+*Figure 3: Description*
 <img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
+*Figure 2: Inventory*
+<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
+
+*Figure 3: Directions*
+<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
 
 *Instructions: Capture screenshots of your working application, drag and drop the images and the link will be generated automatically.*
 
 ## Features
 
-- Upload an image.
-- Adjust image brightness.
-- Preview the edited image.
-- Reset the image to its original state.
-
-*Instructions: List the main features that you have successfully implemented in your application.*
+- Look around a room.
+- Pick up and drop items when able.
+- Select a direction to move.
+- Certain items are needed in order to move.
 
 ## Technologies Used
 
 - Python
-- Gradio
-- Pillow
-
-*Instructions: List the programming language, libraries, frameworks, and other relevant technologies used in your project.*
+- Tkinter
 
 ## Installation and Running the Application
 
 ### Prerequisites
 
 - Python 3
-- Required Python libraries
+- * Tkinter should already be apart of your Python 3
 
 ### Step 1: Clone the repository
 
@@ -73,11 +62,9 @@ My Photo Studio is a Python application that allows users to edit images, adjust
 
 `pip install -r requirements.txt`
 
-### Step 3: Run the application
+### Step 3: Run the application -> be sure not to use a browser based code space (colab, github codespaces) aas tkinter doesn't like running with these.
 
 `python app.py`
-
-*Instructions: Provide the exact steps required to run your application. Update the file names, dependencies, and commands according to your project. Someone unfamiliar with your code should be able to run your application by following these instructions.*
 
 ## Lessons Learned
 
@@ -128,15 +115,11 @@ Finding and fixing unexpected bugs also helped me become more confident in my pr
 - Did you accomplish something you initially thought would be difficult?
 - How has this project helped you grow as a programmer?
 
-## About the Developer (Optional)
+## About the Developer
 
-**Your Name**
-
+**Jo W.C**
 CISC-121 | Queen's University
 
+## Acknowledgements
 
-*Instructions: Replace the placeholders with your own information if you wish. Your photograph and personal profile links are entirely optional.*
-
-## Acknowledgements (If Applicable)
-
-*Provide appropriate credit to external resources, tutorials, libraries, assets, and tools used during the development of your application.*
+*Thank you so much GeeksforGeeks and W3Schools. You are my lifelines <3*
