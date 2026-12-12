@@ -238,11 +238,11 @@ STORY = {
                 "An endless library.\n"
                 "Shelves that don't make sense. Curly ladders that have no purpose.\n"
                 "You could stay here forever.\n\n"
-                "There are three locked rooms labeled 'B'."
+                "There are three locked rooms labeled 'Bed' and a number for each one."
             ),
             "directions": {"Left": "bed3", "Right": "bed2", "Forward": "bed1", "Back": "corridor"},
             "direction_requirements": {"Left": ["Lighter"], "Right": ["Lighter"], "Forward": ["Lighter"], "Back": ["Lighter"]},
-            "direction_use_requirements": {"Left": ["Bedroom Three key"], "Right": ["Bedroom Two key"], "Forward": ["Bedroom One key"]},
+            "direction_use_requirements": {"Bed 3": ["Bedroom Three key"], "Bed 2": ["Bedroom Two key"], "Bed 1": ["Bedroom One key"]},
             "items": [],
         },
         "bed1": {
