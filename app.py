@@ -1,3 +1,4 @@
+import random
 import tkinter as tk
 from tkinter import scrolledtext
 
@@ -236,7 +237,8 @@ STORY = {
             "description": (
                 "An endless library.\n"
                 "Shelves that don't make sense. Curly ladders that have no purpose.\n"
-                "You could stay here forever."
+                "You could stay here forever.\n\n"
+                "There are three locked rooms labeled 'B'."
             ),
             "directions": {"Left": "bed3", "Right": "bed2", "Forward": "bed1", "Back": "corridor"},
             "direction_requirements": {"Left": ["Lighter"], "Right": ["Lighter"], "Forward": ["Lighter"], "Back": ["Lighter"]},
@@ -295,6 +297,10 @@ class TextAdventure:
         self.current_room = story["start"]
         self.inventory = []
         self.room_revealed = False
+        self.room_items = {
+            room_key: list(room.get("items", []))
+            for room_key, room in story["rooms"].items()
+        }
         # Keep each room's messages and unlocked items when the player returns.
         self.room_messages = {room_key: [] for room_key in story["rooms"]}
         self.maze_direction_history = []
@@ -485,21 +491,32 @@ class TextAdventure:
             )
 
         if self.room_revealed:
-            for direction, destination in directions.items():
-                self.add_action_button(
-                    f"Go {direction}",
+            direction_options = [
+                (
+                    direction,
                     lambda target=destination, heading=direction: self.go_to(
                         target, heading
                     ),
-                    parent=direction_column,
-                    back_button=direction == "Back",
+                    direction == "Back",
                 )
-            for direction in room.get("wrong_directions", {}):
+                for direction, destination in directions.items()
+            ]
+            direction_options.extend(
+                (
+                    direction,
+                    lambda heading=direction: self.try_wrong_direction(heading),
+                    direction == "Back",
+                )
+                for direction in room.get("wrong_directions", {})
+            )
+            if room.get("maze"):
+                random.shuffle(direction_options)
+            for direction, command, is_back in direction_options:
                 self.add_action_button(
                     f"Go {direction}",
-                    lambda heading=direction: self.try_wrong_direction(heading),
+                    command,
                     parent=direction_column,
-                    back_button=direction == "Back",
+                    back_button=is_back,
                 )
             for item in available_items:
                 self.add_action_button(
@@ -559,7 +576,7 @@ class TextAdventure:
         """Return uncollected room items whose requirements are met."""
         room = self.story["rooms"][self.current_room]
         available = []
-        for item in room.get("items", []):
+        for item in self.room_items[self.current_room]:
             requirements = room.get("item_requirements", {}).get(item, [])
             if item in self.inventory or self.missing_item_requirements(item):
                 continue
@@ -572,7 +589,7 @@ class TextAdventure:
         """Return locked room items and their missing or usable prerequisites."""
         room = self.story["rooms"][self.current_room]
         locked_items = {}
-        for item in room.get("items", []):
+        for item in self.room_items[self.current_room]:
             if item in self.inventory:
                 continue
             missing_items = self.missing_item_requirements(item)
@@ -744,7 +761,7 @@ class TextAdventure:
             return
 
         self.inventory.remove(item)
-        room_items = self.story["rooms"][self.current_room].setdefault("items", [])
+        room_items = self.room_items[self.current_room]
         if item not in room_items:
             room_items.append(item)
         self.inventory_open = False
@@ -754,7 +771,7 @@ class TextAdventure:
 
     def take_item(self, item):
         """Add an item from the current room to the player's inventory."""
-        room_items = self.story["rooms"][self.current_room].get("items", [])
+        room_items = self.room_items[self.current_room]
         if item not in room_items or item in self.inventory:
             return
 
@@ -780,6 +797,7 @@ class TextAdventure:
             return
 
         self.inventory.append(item)
+        room_items.remove(item)
         message = f"Added {item} to your inventory."
         if item != "Note":
             item_description = self.find_item_description(item)
