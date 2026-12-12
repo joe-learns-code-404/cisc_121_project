@@ -6,7 +6,7 @@
 
 https://github.com/user-attachments/assets/a01d0a69-f977-48ca-b723-f7415ed091f5
 
-[Watch the Project Demonstration](YOUR_VIDEO_LINK)
+[Watch the Project Demonstration]()
 
 *Instructions: Replace the link above with your own 30–120 second demonstration video. Show your application in action and explain its main features. You can also upload your video directly by dragging and dropping it into the GitHub README editor.*
 
