@@ -13,7 +13,7 @@
 This is an interactive story that allows the user to explore and figure out how to escape.
 There are different tasks, items and cool features that a player needs to use in order to complete the game.
 
-## Screenshots (Recommended)
+## Screenshots
 
 *Figure 1: The starting page.*
 <img width="1336" height="324" alt="start-up" src="https://github.com/user-attachments/assets/63f6f6ec-16d5-4f4b-8565-904988f6448a" />
