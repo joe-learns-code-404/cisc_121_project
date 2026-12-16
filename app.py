@@ -66,8 +66,20 @@ STORY = {
                 "Before you can take another step, the ground opens up into a bottomless pit. \n"
                 "The pit grows stairs."
             ),
-            "directions": {"Down": "maze1", "Back": "beginning"},
+            "directions": {"Down": "start", "Back": "beginning"},
             "direction_requirements": {"Down": ["Lighter"], "Back": ["Lighter"]},
+            "items": [],
+        },
+        "start": {
+            "name": "The Start",
+            "maze": True,
+            "description": (
+                "The start.\n"
+                "Make the right choice. Stone surrounds you on all sides.\n"
+                "You have only so many choices."
+            ),
+            "directions": {"Forward": "maze1", "Back": "stairs"},
+            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze1": {
@@ -77,8 +89,11 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Forward": "maze2", "Back": "stairs"},
-            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
+            "directions": {"Right": "maze2", "Back": "start"},
+            "wrong_directions": {
+                "Left": "Dead end",
+            },
+            "direction_requirements": {"Right": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze2": {
@@ -88,11 +103,12 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Right": "maze3", "Back": "maze1"},
+            "directions": {"Left": "maze3", "Back": "start"},
             "wrong_directions": {
-                "Left": "Dead end",
+                "Right": "Dead end",
+                "Forward": "Dead end",
             },
-            "direction_requirements": {"Right": ["Lighter"], "Back": ["Lighter"]},
+            "direction_requirements": {"Left": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze3": {
@@ -102,9 +118,8 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Left": "maze4", "Back": "maze2"},
+            "directions": {"Left": "maze4", "Back": "start"},
             "wrong_directions": {
-                "Right": "Dead end",
                 "Forward": "Dead end",
             },
             "direction_requirements": {"Left": ["Lighter"], "Back": ["Lighter"]},
@@ -117,11 +132,11 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Left": "maze5", "Back": "maze3"},
+            "directions": {"Forward": "maze5", "Back": "start"},
             "wrong_directions": {
-                "Forward": "Dead end",
+                "Left": "Dead end",
             },
-            "direction_requirements": {"Left": ["Lighter"], "Back": ["Lighter"]},
+            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze5": {
@@ -131,11 +146,8 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Forward": "maze6", "Back": "maze4"},
-            "wrong_directions": {
-                "Left": "Dead end",
-            },
-            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
+            "directions": {"Right": "maze6", "Back": "start"},
+            "direction_requirements": {"Right": ["Lighter"],  "Back": ["Lighter"]},
             "items": [],
         },
         "maze6": {
@@ -145,8 +157,11 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Right": "maze7", "Back": "maze5"},
-            "direction_requirements": {"Right": ["Lighter"],  "Back": ["Lighter"]},
+            "directions": {"Right": "maze7", "Back": "start"},
+            "wrong_directions": {
+                "Forward": "Dead end",
+            },
+            "direction_requirements": {"Right": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze7": {
@@ -156,11 +171,11 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Right": "maze8", "Back": "maze6"},
+            "directions": {"Forward": "maze8", "Back": "start"},
             "wrong_directions": {
-                "Forward": "Dead end",
+                "Left": "Dead end",
             },
-            "direction_requirements": {"Right": ["Lighter"], "Back": ["Lighter"]},
+            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
             "items": [],
         },
         "maze8": {
@@ -170,11 +185,8 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Forward": "maze9", "Back": "maze7"},
-            "wrong_directions": {
-                "Left": "Dead end",
-            },
-            "direction_requirements": {"Forward": ["Lighter"], "Back": ["Lighter"]},
+            "directions": {"Forward": "maze9", "Back": "start"},
+            "direction_requirements": {"Forward": ["Lighter"],  "Back": ["Lighter"]},
             "items": [],
         },
         "maze9": {
@@ -184,18 +196,7 @@ STORY = {
                 "Make the right choice. Stone surrounds you on all sides.\n"
                 "You have only so many choices."
             ),
-            "directions": {"Forward": "maze10", "Back": "maze8"},
-            "direction_requirements": {"Forward": ["Lighter"],  "Back": ["Lighter"]},
-            "items": [],
-        },
-        "maze10": {
-            "name": "The Maze",
-            "maze": True,
-            "description": (
-                "Make the right choice. Stone surrounds you on all sides.\n"
-                "You have only so many choices."
-            ),
-            "directions": {"Right": "bar", "Back": "maze9"},
+            "directions": {"Right": "bar", "Back": "start"},
             "wrong_directions": {
                 "Forward": "Dead end",
             },
@@ -209,7 +210,7 @@ STORY = {
                 "It doesn't even seem stocked up.\n"
                 "The 1950s vibe is welcomed however."
             ),
-            "directions": {"Forward": "corridor", "Left": "storage", "Back": "maze10"},
+            "directions": {"Forward": "corridor", "Left": "storage", "Back": "start"},
             "direction_requirements": {"Forward": ["Lighter"], "Left": ["Lighter"], "Back": ["Lighter"]},
             "items": ["Bedroom One key"],
         },
@@ -238,11 +239,11 @@ STORY = {
                 "An endless library.\n"
                 "Shelves that don't make sense. Curly ladders that have no purpose.\n"
                 "You could stay here forever.\n\n"
-                "There are three locked rooms labeled 'Bed' and a number for each one."
+                "There are three locked rooms labeled 'B'."
             ),
             "directions": {"Left": "bed3", "Right": "bed2", "Forward": "bed1", "Back": "corridor"},
             "direction_requirements": {"Left": ["Lighter"], "Right": ["Lighter"], "Forward": ["Lighter"], "Back": ["Lighter"]},
-            "direction_use_requirements": {"Bed 3": ["Bedroom Three key"], "Bed 2": ["Bedroom Two key"], "Bed 1": ["Bedroom One key"]},
+            "direction_use_requirements": {"Left": ["Bedroom Three key"], "Right": ["Bedroom Two key"], "Forward": ["Bedroom One key"]},
             "items": [],
         },
         "bed1": {
